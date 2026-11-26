@@ -1,4 +1,4 @@
-const determinerImage = (type) => {
+export const determinerImage = (type) => {
     if (type.toLowerCase().includes("dvd")) {
         return {
             src: "./src/images/dvd.png",
@@ -25,4 +25,14 @@ const determinerImage = (type) => {
     }
 };
 
-export default determinerImage;
+export const formaterDonnee = (item) => {
+
+  return {
+    id: item.rang,
+    rang: item.rang,
+    type: item.type_de_document ?? "",
+    reservations: item.reservations,
+    titre: item.titre,
+    auteur: item.auteur ?? "",
+  }
+}

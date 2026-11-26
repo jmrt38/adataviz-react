@@ -137,6 +137,28 @@ main {
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
+.afficher-details {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    padding: 6px 10px;
+
+    background-color: #f1f3f5;
+    color: #495057;
+
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.afficher-details:hover {
+    background-color: #e2e6ea;
+}
+
 .rang {
     position: absolute;
     top: 8px;
@@ -170,16 +192,18 @@ main {
 
 .pagination {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 10px;
-  margin: 40px 0;
+  gap: 8px;
+  margin: 30px 10px;
+  padding: 0 5px;
 }
 
 .pagination button {
-  min-width: 40px;
-  height: 40px;
-  padding: 0 10px;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
   border: 1px solid #142d50;
   border-radius: 6px;
   background-color: white;
@@ -195,7 +219,7 @@ main {
   color: white;
 }
 
-.pagination button.active {
+.pagination button.page-active {
   background-color: #142d50;
   color: white;
 }
@@ -203,6 +227,28 @@ main {
 .pagination button:disabled {
   opacity: 0.35;
   cursor: not-allowed;
+}
+
+.pagination span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 480px) {
+  .pagination {
+    gap: 5px;
+    margin: 20px 5px;
+  }
+
+  .pagination button {
+    min-width: 32px;
+    height: 32px;
+    padding: 0 5px;
+    font-size: 0.8rem;
+  }
 }
 
 footer {

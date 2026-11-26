@@ -2,7 +2,7 @@ function Entete() {
 
     return (
     <header>
-      <div class="logo">
+      <div className="logo">
         <img
           id="img-logo"
           src="./src/images/book-icon.png"
